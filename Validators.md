@@ -16,3 +16,5 @@ Numbers only, min/max length, no repeating characters (000,111) or ascending/des
 ## Limited Extension
 // TODO: Describe gotchas
 
+## URLs
+Check for http/https, TLDs, and valid suffixes. 
