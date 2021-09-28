@@ -17,4 +17,4 @@ Numbers only, min/max length, no repeating characters (000,111) or ascending/des
 // TODO: Describe gotchas
 
 ## URLs
-Check for http/https, TLDs, and valid suffixes. 
+Check for http/https, TLDs, and valid characters
